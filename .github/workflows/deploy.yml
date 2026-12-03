@@ -3,6 +3,10 @@ on:
   release:
     types: [published]
 
+concurrency:
+  group: wordpress-org-svn-deploy
+  cancel-in-progress: false
+
 jobs:
   tag:
     name: New release

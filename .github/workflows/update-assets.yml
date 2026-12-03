@@ -7,6 +7,10 @@ on:
       - 'readme.txt'
       - '.wordpress-org/**'
 
+concurrency:
+  group: wordpress-org-svn-deploy
+  cancel-in-progress: false
+
 jobs:
   update:
     name: Update WordPress.org Readme and Assets
